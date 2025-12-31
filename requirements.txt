@@ -1,0 +1,5 @@
+python-telegram-bot==20.3
+g4f==0.5.7.3
+requests
+aiohttp
+nest-asyncio
